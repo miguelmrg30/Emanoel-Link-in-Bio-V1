@@ -15,55 +15,73 @@
   <link rel="stylesheet" href="assets/styles.css?v=20261109-whatsapp2">
   <link rel="stylesheet" href="assets/desktop.css" media="(min-width: 1100px)">
   <style>
-    .banner-workshop {
+    .banner-perfil {
       min-height: 224px;
       background:
-        radial-gradient(ellipse at 83% 78%, #37156785, transparent 53%),
-        linear-gradient(115deg, #100c1d 3%, #151024 60%, #100a1d);
-      border-color: #9165cc75;
+        radial-gradient(ellipse at 91% 68%, #472077 0%, transparent 62%),
+        linear-gradient(112deg, #110b1e, #211039 68%, #160b2b);
+      border-color: #cc9dff99;
+      box-shadow: 0 12px 36px #280f4a5c, inset 0 1px #e5c6ff35;
     }
-    .banner-workshop::after {
-      background: linear-gradient(90deg, #110d1f 4%, #110d1fe8 38%, #110d1f44 65%, transparent 83%);
+    .banner-perfil:hover {
+      border-color: #edd5ff;
+      box-shadow: 0 13px 40px #7c3ed253, inset 0 1px #e5c6ff42;
     }
-    .workshop-art {
+    .banner-perfil::after {
+      background: linear-gradient(90deg, #120b20 4%, #120b20db 38%, #120b2050 57%, transparent 79%);
+    }
+    .perfil-art {
       position: absolute;
-      right: 8px;
-      top: 50%;
-      width: min(51%, 300px);
-      height: auto;
       z-index: -2;
-      transform: translateY(-51%);
+      top: 50%;
+      right: 1%;
+      width: min(53%, 280px);
+      height: auto;
+      transform: translateY(-50%);
       mix-blend-mode: screen;
-      mask-image: linear-gradient(90deg, transparent, #000 18%, #000 96%, #000c);
+      mask-image: linear-gradient(90deg, transparent 2%, #000 22%, #000 96%, transparent),
+                  linear-gradient(0deg, transparent 2%, #000 12%, #000 91%, transparent);
+      mask-composite: intersect;
       pointer-events: none;
     }
-    .banner-workshop .banner-copy { width: 65%; padding-right: 0; }
-    .banner-workshop .banner-rule { background: #bf8bff; box-shadow: 0 0 14px #9e52ff80; }
-    .banner-workshop p { color: #f0e8ff; }
-    .workshop-time { white-space: nowrap; }
-    .banner-workshop .action-label {
-      background: linear-gradient(180deg, #7743d8, #5727a7);
-      border-color: #c49cff91;
+    .banner-perfil .banner-copy { width: 65%; padding-right: 0; }
+    .banner-perfil h2 { font-size: clamp(1.6rem, 4.5vw, 2.35rem); line-height: 1.02; }
+    .perfil-airline {
+      display: block;
+      margin-top: 5px;
+      color: #ffdea8;
+      font-size: .64em;
+      font-weight: 800;
+      letter-spacing: .15em;
     }
-    @media (max-width: 640px) {
-      .workshop-time { display: block; }
-      .workshop-separator { display: none; }
+    .banner-perfil .banner-rule { background: #dbadff; box-shadow: 0 0 12px #c380ff9c; }
+    .banner-perfil p { max-width: 22ch; color: #f3eaff; }
+    .banner-perfil .action-label {
+      color: #241327;
+      background: linear-gradient(160deg, #ffe8ba, #d9a664);
+      border-color: #fff0cdb8;
+      box-shadow: 0 5px 19px #ecac5f30;
     }
     @media (max-width: 480px) {
-      .banner-workshop { min-height: 216px; }
-      .banner-workshop .banner-copy { width: 67%; }
-      .banner-workshop::after {
-        background: linear-gradient(90deg, #110d1f 4%, #110d1fda 39%, #110d1f28 61%, transparent 83%);
-      }
-      .workshop-art { top: 44%; right: 0; width: 51%; }
+      .banner-perfil { min-height: 216px; }
+      .banner-perfil .banner-copy { width: 66%; }
+      .banner-perfil h2 { font-size: 24px; }
+      .perfil-art { width: 55%; right: -1%; top: 47%; }
     }
     @media (max-width: 359px) {
-      .banner-workshop .banner-copy { width: 73%; }
-      .banner-workshop .action-label { font-size: 14px; }
-      .workshop-art { right: -2px; width: 53%; }
+      .banner-perfil .banner-copy { width: 72%; }
+      .banner-perfil h2 { font-size: 22px; }
+      .banner-perfil .action-label { font-size: 14px; }
     }
-
-    .banner-workshop h2 { max-width: 19ch; text-wrap: balance; }
+    @media (prefers-reduced-motion: no-preference) {
+      .banner-perfil.perfil-entrando {
+        animation: perfil-entrada 680ms cubic-bezier(.2, .72, .25, 1) both;
+      }
+      @keyframes perfil-entrada {
+        from { transform: translateY(10px); opacity: .65; }
+        to { transform: translateY(0); opacity: 1; }
+      }
+    }
 
     .banner-community {
       background: radial-gradient(ellipse at 86% 70%, #66183b, transparent 60%),
@@ -161,14 +179,14 @@
       </div>
     </header>
 
-    <nav class="accesses" id="acessos" aria-label="Gravação do workshop, comunidade, treinamento da Azul e contato">
-      <a class="banner banner-workshop" href="https://workshop-gravacao.operfilexplicacomissario.com.br/">
-        <img class="workshop-art" src="assets/workshop-gravacao-0312.jpg" width="640" height="640" decoding="async" alt="Gravação — Workshop 03/12">
+    <nav class="accesses" id="acessos" aria-label="Perfil Sem Medo LATAM, comunidade, treinamento da Azul e contato">
+      <a class="banner banner-perfil" href="https://perfilsemmedo.operfilexplicacomissario.com.br/?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=perfil_sem_medo_latam&amp;utm_content=link_bio">
+        <img class="perfil-art" src="assets/perfil-sem-medo-checklist.jpg" width="640" height="640" decoding="async" alt="">
         <div class="banner-copy">
-          <h2>Garanta a gravação do Workshop</h2>
+          <h2>Perfil Sem Medo <span class="perfil-airline">LATAM</span></h2>
           <span class="banner-rule" aria-hidden="true"></span>
-          <p><span>3 de dezembro</span><span class="workshop-separator"> · </span><span class="workshop-time">19h às 22h · Ao vivo</span></p>
-          <span class="action-label"><span>Saiba mais</span><span class="arrow" aria-hidden="true">›</span></span>
+          <p>Prepare-se para os testes VORA de competências comportamentais e valores pessoais</p>
+          <span class="action-label"><span>Conhecer o curso</span><span class="arrow" aria-hidden="true">›</span></span>
         </div>
       </a>
 
@@ -213,5 +231,17 @@
       <footer>Preparação <span aria-hidden="true">·</span> Estratégia <span aria-hidden="true">·</span> Aviação</footer>
     </div>
   </main>
+  <script>
+    (() => {
+      if (!('IntersectionObserver' in window) || !matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+      const card = document.querySelector('.banner-perfil');
+      const entrance = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        card.classList.add('perfil-entrando');
+        entrance.disconnect();
+      }, { threshold: .24 });
+      entrance.observe(card);
+    })();
+  </script>
 </body>
 </html>
