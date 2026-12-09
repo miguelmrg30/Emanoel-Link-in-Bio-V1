@@ -15,22 +15,22 @@
   <link rel="stylesheet" href="assets/styles.css?v=20261109-whatsapp2">
   <link rel="stylesheet" href="assets/desktop.css" media="(min-width: 1100px)">
   <style>
-    .banner-perfil {
+    .banner-intensivao {
       min-height: 224px;
       background:
-        radial-gradient(ellipse at 91% 68%, #472077 0%, transparent 62%),
-        linear-gradient(112deg, #110b1e, #211039 68%, #160b2b);
-      border-color: #cc9dff99;
-      box-shadow: 0 12px 36px #280f4a5c, inset 0 1px #e5c6ff35;
+        radial-gradient(ellipse at 91% 65%, #4f2e29 0%, transparent 68%),
+        linear-gradient(112deg, #140d1b, #251725 67%, #241821);
+      border-color: #e4af7f85;
+      box-shadow: 0 12px 36px #2a173e60, inset 0 1px #f7d5a635;
     }
-    .banner-perfil:hover {
-      border-color: #edd5ff;
-      box-shadow: 0 13px 40px #7c3ed253, inset 0 1px #e5c6ff42;
+    .banner-intensivao:hover {
+      border-color: #ffe3b5;
+      box-shadow: 0 13px 40px #b6773550, inset 0 1px #f7d5a642;
     }
-    .banner-perfil::after {
-      background: linear-gradient(90deg, #120b20 4%, #120b20db 38%, #120b2050 57%, transparent 79%);
+    .banner-intensivao::after {
+      background: linear-gradient(90deg, #150e1d 4%, #150e1de6 36%, #150e1d50 58%, transparent 78%);
     }
-    .perfil-art {
+    .intensivao-art {
       position: absolute;
       z-index: -2;
       top: 50%;
@@ -44,9 +44,9 @@
       mask-composite: intersect;
       pointer-events: none;
     }
-    .banner-perfil .banner-copy { width: 65%; padding-right: 0; }
-    .banner-perfil h2 { font-size: clamp(1.6rem, 4.5vw, 2.35rem); line-height: 1.02; }
-    .perfil-airline {
+    .banner-intensivao .banner-copy { width: 65%; padding-right: 0; }
+    .banner-intensivao h2 { font-size: clamp(1.6rem, 4.5vw, 2.35rem); line-height: 1.02; }
+    .intensivao-duration {
       display: block;
       margin-top: 5px;
       color: #ffdea8;
@@ -54,30 +54,30 @@
       font-weight: 800;
       letter-spacing: .15em;
     }
-    .banner-perfil .banner-rule { background: #dbadff; box-shadow: 0 0 12px #c380ff9c; }
-    .banner-perfil p { max-width: 22ch; color: #f3eaff; }
-    .banner-perfil .action-label {
+    .banner-intensivao .banner-rule { background: #edad75; box-shadow: 0 0 12px #e6a95e88; }
+    .banner-intensivao p { max-width: 22ch; color: #f4e9f0; }
+    .banner-intensivao .action-label {
       color: #241327;
       background: linear-gradient(160deg, #ffe8ba, #d9a664);
       border-color: #fff0cdb8;
       box-shadow: 0 5px 19px #ecac5f30;
     }
     @media (max-width: 480px) {
-      .banner-perfil { min-height: 216px; }
-      .banner-perfil .banner-copy { width: 66%; }
-      .banner-perfil h2 { font-size: 24px; }
-      .perfil-art { width: 55%; right: -1%; top: 47%; }
+      .banner-intensivao { min-height: 216px; }
+      .banner-intensivao .banner-copy { width: 66%; }
+      .banner-intensivao h2 { font-size: 24px; }
+      .intensivao-art { width: 55%; right: -1%; top: 47%; }
     }
     @media (max-width: 359px) {
-      .banner-perfil .banner-copy { width: 72%; }
-      .banner-perfil h2 { font-size: 22px; }
-      .banner-perfil .action-label { font-size: 14px; }
+      .banner-intensivao .banner-copy { width: 72%; }
+      .banner-intensivao h2 { font-size: 22px; }
+      .banner-intensivao .action-label { font-size: 14px; }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .banner-perfil.perfil-entrando {
-        animation: perfil-entrada 680ms cubic-bezier(.2, .72, .25, 1) both;
+      .banner-intensivao.intensivao-entrando {
+        animation: intensivao-entrada 680ms cubic-bezier(.2, .72, .25, 1) both;
       }
-      @keyframes perfil-entrada {
+      @keyframes intensivao-entrada {
         from { transform: translateY(10px); opacity: .65; }
         to { transform: translateY(0); opacity: 1; }
       }
@@ -179,14 +179,14 @@
       </div>
     </header>
 
-    <nav class="accesses" id="acessos" aria-label="Perfil Sem Medo LATAM, comunidade, treinamento da Azul e contato">
-      <a class="banner banner-perfil" href="https://perfilsemmedo.operfilexplicacomissario.com.br/?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=perfil_sem_medo_latam&amp;utm_content=link_bio">
-        <img class="perfil-art" src="assets/perfil-sem-medo-checklist.jpg" width="640" height="640" decoding="async" alt="">
+    <nav class="accesses" id="acessos" aria-label="Intensivão VORA 48 Horas, comunidade, treinamento da Azul e contato">
+      <a class="banner banner-intensivao" href="https://intensivovora.operfilexplicacomissario.com.br/?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=intensivo_vora_48h&amp;utm_content=link_bio" aria-label="Ver o Intensivão VORA 48 Horas">
+        <img class="intensivao-art" src="assets/intensivao-vora-cronometro.jpg" width="640" height="640" decoding="async" alt="">
         <div class="banner-copy">
-          <h2>Perfil Sem Medo <span class="perfil-airline">LATAM</span></h2>
+          <h2>Intensivão VORA <span class="intensivao-duration">48 HORAS</span></h2>
           <span class="banner-rule" aria-hidden="true"></span>
-          <p>Prepare-se para os testes VORA de competências comportamentais e valores pessoais</p>
-          <span class="action-label"><span>Conhecer o curso</span><span class="arrow" aria-hidden="true">›</span></span>
+          <p>Prepare-se para os testes de competências comportamentais e valores pessoais.</p>
+          <span class="action-label"><span>Ver o intensivo</span><span class="arrow" aria-hidden="true">›</span></span>
         </div>
       </a>
 
@@ -234,10 +234,10 @@
   <script>
     (() => {
       if (!('IntersectionObserver' in window) || !matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
-      const card = document.querySelector('.banner-perfil');
+      const card = document.querySelector('.banner-intensivao');
       const entrance = new IntersectionObserver(([entry]) => {
         if (!entry.isIntersecting) return;
-        card.classList.add('perfil-entrando');
+        card.classList.add('intensivao-entrando');
         entrance.disconnect();
       }, { threshold: .24 });
       entrance.observe(card);
