@@ -84,15 +84,26 @@
     }
 
     .banner-community {
-      background: radial-gradient(ellipse at 86% 70%, #66183b, transparent 60%),
-                  linear-gradient(115deg, #151121, #21152e);
-      border-color: #e45d89;
-      box-shadow: 0 0 0 1px #e45d8945, 0 12px 28px #9e214631;
+      background: radial-gradient(ellipse at 86% 70%, #135639, transparent 60%),
+                  linear-gradient(115deg, #091c16, #10271f);
+      border-color: #45dc92;
+      box-shadow: 0 0 0 1px #45dc9245, 0 12px 28px #16844c31;
     }
     .banner-contact {
-      background: radial-gradient(ellipse at 86% 72%, #085e33, transparent 65%),
-                  linear-gradient(115deg, #041812, #06281c);
-      border-color: #4bff9952;
+      background: radial-gradient(ellipse at 86% 72%, #253c89, transparent 65%),
+                  linear-gradient(115deg, #0c142c, #18244b);
+      border-color: #6989fa85;
+    }
+    .banner-community .banner-art { filter: hue-rotate(168deg) saturate(1.08); }
+    .banner-contact .banner-art { filter: hue-rotate(114deg) saturate(.88); }
+    .banner-community .banner-rule { background: #45dc92; }
+    .banner-community .action-label {
+      background: linear-gradient(180deg, #08743d, #07552f);
+      border-color: #60eb9d90;
+    }
+    .banner-contact .action-label {
+      background: linear-gradient(180deg, #4363c6, #28449a);
+      border-color: #96afff8c;
     }
     .banner-community::after,
     .banner-contact::after { background: none; }
